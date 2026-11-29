@@ -85,11 +85,11 @@ I am an inspired back-end developer and full-time college student from the UK. I
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.25%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.22%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 98.2 kB Used in GitHub's Storage 
+> 📦 97.7 kB Used in GitHub's Storage 
  > 
 > 🏆 1,205 Contributions in the Year 2026
  > 
@@ -102,21 +102,21 @@ I am an inspired back-end developer and full-time college student from the UK. I
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3484 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
-🌆 Daytime                3902 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-🌃 Evening                9297 commits        ██████████░░░░░░░░░░░░░░░   38.48 % 
-🌙 Night                  7477 commits        ████████░░░░░░░░░░░░░░░░░   30.95 % 
+🌞 Morning                3461 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
+🌆 Daytime                3892 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+🌃 Evening                9260 commits        ██████████░░░░░░░░░░░░░░░   38.51 % 
+🌙 Night                  7435 commits        ████████░░░░░░░░░░░░░░░░░   30.92 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   3669 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
-Tuesday                  2753 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
-Wednesday                4193 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.36 % 
-Thursday                 4180 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
-Friday                   2903 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Saturday                 2905 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Sunday                   3557 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+Monday                   3659 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
+Tuesday                  2737 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
+Wednesday                4173 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
+Thursday                 4171 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.34 % 
+Friday                   2864 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+Saturday                 2896 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+Sunday                   3548 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
 ```
 
 
@@ -160,7 +160,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 08:12:51 UTC
+ Last Updated on 29/11/2026 17:25:50 UTC
 <!--END_SECTION:waka-->
 </details>
 
