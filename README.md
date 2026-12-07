@@ -27,11 +27,11 @@ I am an inspired back-end developer and full-time college student from the UK. I
   <br />
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C066%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C068%20hrs%205%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2048%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.73%20million%20lines%20of%20code-blue?style=flat)
 
@@ -39,32 +39,32 @@ I am an inspired back-end developer and full-time college student from the UK. I
 
 > 📦 98.1 kB Used in GitHub's Storage 
  > 
-> 🏆 1,243 Contributions in the Year 2026
+> 🏆 1,250 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 7 Public Repositories 
+> 📜 8 Public Repositories 
  > 
 > 🔑 14 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2697 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
-🌆 Daytime                3212 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
-🌃 Evening                7407 commits        ██████████░░░░░░░░░░░░░░░   39.12 % 
-🌙 Night                  5620 commits        ███████░░░░░░░░░░░░░░░░░░   29.68 % 
+🌞 Morning                2700 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
+🌆 Daytime                3226 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+🌃 Evening                7407 commits        ██████████░░░░░░░░░░░░░░░   39.08 % 
+🌙 Night                  5620 commits        ███████░░░░░░░░░░░░░░░░░░   29.65 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   2928 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
-Tuesday                  2305 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Wednesday                3297 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
-Thursday                 3252 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
-Friday                   2120 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-Saturday                 2434 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
-Sunday                   2600 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+Monday                   2938 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+Tuesday                  2305 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Wednesday                3304 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
+Thursday                 3252 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
+Friday                   2120 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
+Saturday                 2434 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Sunday                   2600 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
 ```
 
 
@@ -74,13 +74,17 @@ Sunday                   2600 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+TypeScript               42 mins             ████████████████░░░░░░░░░   65.10 % 
+JavaScript               11 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+JSON                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.65 % 
+YAML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  1 hr 6 mins         █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+sapphire-plugins         1 hr 6 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -92,17 +96,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               39 repos            ███████████████░░░░░░░░░░   59.09 % 
-JavaScript               9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-Shell                    5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-CSS                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+TypeScript               40 repos            ███████████████░░░░░░░░░░   59.70 % 
+JavaScript               9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Shell                    5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
+CSS                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
 ```
 
 
 
 
- Last Updated on 07/12/2026 00:56:02 UTC
+ Last Updated on 07/12/2026 09:18:06 UTC
 <!--END_SECTION:waka-->
 </details>
 
