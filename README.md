@@ -27,19 +27,19 @@ I am an inspired back-end developer and full-time college student from the UK. I
   <br />
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C068%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C069%20hrs%2045%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2048%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-15-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.73%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.72%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 98.1 kB Used in GitHub's Storage 
  > 
-> 🏆 1,250 Contributions in the Year 2026
+> 🏆 1,251 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -50,21 +50,21 @@ I am an inspired back-end developer and full-time college student from the UK. I
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2700 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-🌆 Daytime                3222 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
-🌃 Evening                7406 commits        ██████████░░░░░░░░░░░░░░░   39.09 % 
-🌙 Night                  5619 commits        ███████░░░░░░░░░░░░░░░░░░   29.66 % 
+🌞 Morning                2697 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
+🌆 Daytime                3205 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
+🌃 Evening                7404 commits        ██████████░░░░░░░░░░░░░░░   39.14 % 
+🌙 Night                  5612 commits        ███████░░░░░░░░░░░░░░░░░░   29.66 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   2940 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-Tuesday                  2305 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Wednesday                3303 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
-Thursday                 3250 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
-Friday                   2118 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-Saturday                 2433 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Sunday                   2598 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+Monday                   2929 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
+Tuesday                  2301 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Wednesday                3291 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
+Thursday                 3249 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+Friday                   2119 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Saturday                 2430 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Sunday                   2599 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
 ```
 
 
@@ -74,17 +74,18 @@ Sunday                   2598 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-TypeScript               42 mins             ████████████████░░░░░░░░░   65.10 % 
-JavaScript               11 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-JSON                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.65 % 
-YAML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+TypeScript               2 hrs 4 mins        ███████████████████░░░░░░   74.99 % 
+JavaScript               11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
+Markdown                 11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+JSON                     10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
+YAML                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
 
 🔥 Editors: 
-VS Code                  1 hr 6 mins         █████████████████████████   100.00 % 
+VS Code                  2 hrs 45 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-sapphire-plugins         1 hr 6 mins         █████████████████████████   100.00 % 
+seedcord                 1 hr 39 mins        ███████████████░░░░░░░░░░   60.08 % 
+sapphire-plugins         1 hr 6 mins         ██████████░░░░░░░░░░░░░░░   39.92 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -106,7 +107,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 08:55:54 UTC
+ Last Updated on 08/12/2026 21:09:57 UTC
 <!--END_SECTION:waka-->
 </details>
 
