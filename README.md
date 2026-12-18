@@ -27,7 +27,7 @@ I am an inspired back-end developer and full-time college student from the UK. I
   <br />
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C069%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C070%20hrs%201%20min-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2048%20mins-blue?style=flat)
 
@@ -50,21 +50,21 @@ I am an inspired back-end developer and full-time college student from the UK. I
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2712 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-🌆 Daytime                3285 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.26 % 
-🌃 Evening                7419 commits        ██████████░░░░░░░░░░░░░░░   38.99 % 
-🌙 Night                  5613 commits        ███████░░░░░░░░░░░░░░░░░░   29.50 % 
+🌞 Morning                2712 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
+🌆 Daytime                3296 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+🌃 Evening                7419 commits        ██████████░░░░░░░░░░░░░░░   38.97 % 
+🌙 Night                  5613 commits        ███████░░░░░░░░░░░░░░░░░░   29.48 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   2965 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
+Monday                   2970 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
 Tuesday                  2301 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
-Wednesday                3330 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
-Thursday                 3269 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-Friday                   2131 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-Saturday                 2432 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
-Sunday                   2601 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+Wednesday                3335 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.52 % 
+Thursday                 3269 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+Friday                   2132 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Saturday                 2432 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
+Sunday                   2601 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
 ```
 
 
@@ -74,13 +74,18 @@ Sunday                   2601 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    18 mins             █████████████░░░░░░░░░░░░   53.23 % 
+TypeScript               15 mins             ███████████░░░░░░░░░░░░░░   44.82 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  35 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Kings-Utility            31 mins             ███████████████████████░░   90.93 % 
+skynetbot                3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -102,7 +107,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 03:02:14 UTC
+ Last Updated on 18/12/2026 09:07:53 UTC
 <!--END_SECTION:waka-->
 </details>
 
