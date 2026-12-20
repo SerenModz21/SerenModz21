@@ -27,7 +27,7 @@ I am an inspired back-end developer and full-time college student from the UK. I
   <br />
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C070%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C070%20hrs%2021%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2048%20mins-blue?style=flat)
 
@@ -50,21 +50,21 @@ I am an inspired back-end developer and full-time college student from the UK. I
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3136 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
-🌆 Daytime                3714 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
-🌃 Evening                8611 commits        ██████████░░░░░░░░░░░░░░░   38.54 % 
-🌙 Night                  6884 commits        ████████░░░░░░░░░░░░░░░░░   30.81 % 
+🌞 Morning                3146 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
+🌆 Daytime                3713 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+🌃 Evening                8599 commits        ██████████░░░░░░░░░░░░░░░   38.41 % 
+🌙 Night                  6932 commits        ████████░░░░░░░░░░░░░░░░░   30.96 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   3424 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-Tuesday                  2637 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-Wednesday                3883 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
-Thursday                 3920 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.54 % 
-Friday                   2534 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
-Saturday                 2711 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-Sunday                   3236 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
+Monday                   3440 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+Tuesday                  2628 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+Wednesday                3882 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.34 % 
+Thursday                 3938 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
+Friday                   2520 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
+Saturday                 2716 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
+Sunday                   3266 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
 ```
 
 
@@ -74,18 +74,19 @@ Sunday                   3236 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-Other                    18 mins             █████████████░░░░░░░░░░░░   53.23 % 
-TypeScript               15 mins             ███████████░░░░░░░░░░░░░░   44.82 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+JSON                     20 mins             █████████░░░░░░░░░░░░░░░░   36.25 % 
+Other                    18 mins             █████████░░░░░░░░░░░░░░░░   34.16 % 
+TypeScript               15 mins             ███████░░░░░░░░░░░░░░░░░░   28.82 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 🔥 Editors: 
-VS Code                  35 mins             █████████████████████████   100.00 % 
+VS Code                  55 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Kings-Utility            31 mins             ███████████████████████░░   90.93 % 
-skynetbot                3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
+Kings-Utility            31 mins             ██████████████░░░░░░░░░░░   57.73 % 
+seren.dev                20 mins             █████████░░░░░░░░░░░░░░░░   36.50 % 
+skynetbot                3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -107,7 +108,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 01:39:53 UTC
+ Last Updated on 20/12/2026 07:25:00 UTC
 <!--END_SECTION:waka-->
 </details>
 
