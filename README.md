@@ -27,11 +27,11 @@ I am an inspired back-end developer and full-time college student from the UK. I
   <br />
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C070%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C072%20hrs%2013%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2048%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-24-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-35-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.94%20million%20lines%20of%20code-blue?style=flat)
 
@@ -51,9 +51,9 @@ I am an inspired back-end developer and full-time college student from the UK. I
 
 ```text
 🌞 Morning                3010 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
-🌆 Daytime                3672 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
+🌆 Daytime                3670 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
 🌃 Evening                8231 commits        ██████████░░░░░░░░░░░░░░░   38.55 % 
-🌙 Night                  6438 commits        ████████░░░░░░░░░░░░░░░░░   30.15 % 
+🌙 Night                  6438 commits        ████████░░░░░░░░░░░░░░░░░   30.16 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
@@ -61,8 +61,8 @@ I am an inspired back-end developer and full-time college student from the UK. I
 Monday                   3322 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
 Tuesday                  2504 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
 Wednesday                3784 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
-Thursday                 3703 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.34 % 
-Friday                   2401 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
+Thursday                 3703 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
+Friday                   2399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
 Saturday                 2641 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
 Sunday                   2996 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
 ```
@@ -74,19 +74,19 @@ Sunday                   2996 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-JSON                     20 mins             █████████░░░░░░░░░░░░░░░░   36.25 % 
-Other                    18 mins             █████████░░░░░░░░░░░░░░░░   34.16 % 
-TypeScript               15 mins             ███████░░░░░░░░░░░░░░░░░░   28.82 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+TypeScript               54 mins             ████████░░░░░░░░░░░░░░░░░   32.74 % 
+JSON                     51 mins             ████████░░░░░░░░░░░░░░░░░   30.74 % 
+Astro                    25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
+Other                    18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
+JavaScript               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
 
 🔥 Editors: 
-VS Code                  55 mins             █████████████████████████   100.00 % 
+VS Code                  2 hrs 47 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Kings-Utility            31 mins             ██████████████░░░░░░░░░░░   57.73 % 
-seren.dev                20 mins             █████████░░░░░░░░░░░░░░░░   36.50 % 
-skynetbot                3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
+seren.dev                2 hrs 12 mins       ████████████████████░░░░░   79.05 % 
+Kings-Utility            31 mins             █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+skynetbot                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -108,7 +108,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 04:54:22 UTC
+ Last Updated on 23/12/2026 12:06:14 UTC
 <!--END_SECTION:waka-->
 </details>
 
