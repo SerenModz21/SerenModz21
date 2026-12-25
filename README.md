@@ -47,6 +47,52 @@ I am an inspired back-end developer and full-time college student from the UK. I
  > 
 > 🔑 14 Private Repositories 
  > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                3002 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+🌆 Daytime                3627 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
+🌃 Evening                8227 commits        ██████████░░░░░░░░░░░░░░░   38.66 % 
+🌙 Night                  6424 commits        ████████░░░░░░░░░░░░░░░░░   30.19 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   3299 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+Tuesday                  2496 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
+Wednesday                3759 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+Thursday                 3699 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
+Friday                   2396 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
+Saturday                 2635 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+Sunday                   2996 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/London
+
+💬 Programming Languages: 
+JSON                     51 mins             ██████████░░░░░░░░░░░░░░░   38.54 % 
+TypeScript               39 mins             ███████░░░░░░░░░░░░░░░░░░   29.54 % 
+Astro                    25 mins             █████░░░░░░░░░░░░░░░░░░░░   19.23 % 
+JavaScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
+
+🔥 Editors: 
+VS Code                  2 hrs 12 mins       █████████████████████████   100.00 % 
+
+🐱‍💻 Projects: 
+seren.dev                2 hrs 12 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -60,7 +106,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 09:49:12 UTC
+ Last Updated on 25/12/2026 17:06:10 UTC
 <!--END_SECTION:waka-->
 </details>
 
