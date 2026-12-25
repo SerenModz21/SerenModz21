@@ -31,7 +31,7 @@ I am an inspired back-end developer and full-time college student from the UK. I
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2048%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-35-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-67-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.92%20million%20lines%20of%20code-blue?style=flat)
 
@@ -47,54 +47,6 @@ I am an inspired back-end developer and full-time college student from the UK. I
  > 
 > 🔑 14 Private Repositories 
  > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                3002 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-🌆 Daytime                3627 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
-🌃 Evening                8229 commits        ██████████░░░░░░░░░░░░░░░   38.67 % 
-🌙 Night                  6424 commits        ████████░░░░░░░░░░░░░░░░░   30.19 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   3299 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
-Tuesday                  2496 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
-Wednesday                3759 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
-Thursday                 3700 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-Friday                   2396 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-Saturday                 2636 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
-Sunday                   2996 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/London
-
-💬 Programming Languages: 
-TypeScript               54 mins             ████████░░░░░░░░░░░░░░░░░   32.74 % 
-JSON                     51 mins             ████████░░░░░░░░░░░░░░░░░   30.74 % 
-Astro                    25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-Other                    18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
-JavaScript               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
-
-🔥 Editors: 
-VS Code                  2 hrs 47 mins       █████████████████████████   100.00 % 
-
-🐱‍💻 Projects: 
-seren.dev                2 hrs 12 mins       ████████████████████░░░░░   79.05 % 
-Kings-Utility            31 mins             █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-skynetbot                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -108,7 +60,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 02:59:34 UTC
+ Last Updated on 25/12/2026 09:49:12 UTC
 <!--END_SECTION:waka-->
 </details>
 
